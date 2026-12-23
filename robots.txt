@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ferlitoxd-stack.github.io/ferlitoxd-stack/sitemap.xml
